@@ -1,6 +1,14 @@
 # 应用模块描述
 1. 个人信息
+
 2. 关系链数据
+
+* [/relation/follower_list](#查看用户粉丝列表)
+* /relation/following_list
+* /relation/add
+* /relation/delete
+*  
+
 3. 聚合消息（Feed）
 4. 通用服务配置
 5. 相册照片服务
