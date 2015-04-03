@@ -3,7 +3,6 @@
 
 * [/profile](#获取个人资料)
 * /profile/edit
-* /profile/video_list
 * =======================
 
 关系链数据
@@ -32,7 +31,8 @@
 
 视频服务
 
-* 
+* /video/upload
+* /video/get
 * =======================
 
 内容服务
